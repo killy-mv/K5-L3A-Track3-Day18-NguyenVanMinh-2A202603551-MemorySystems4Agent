@@ -7,6 +7,7 @@
 - Repo: https://github.com/killy-mv/K5-L3A-Track3-Day18-NguyenVanMinh-2A202603551-MemorySystems4Agent
 - Commit nền: fab9df1fdb1654067011e421e7fe56078792d5dc. Code kiểm thử là bản working tree chưa commit; cần cập nhật commit bài làm sau khi commit.
 - Môi trường: Windows, Python 3.15.2, virtual environment .venv, dependencies trong lab/config/requirements.txt. Core offline.
+- Commit code đã kiểm thử: b2648d7
 
 Lệnh tái hiện từ root (sau khi khôi phục mọi file đề về bản phát hành):
 

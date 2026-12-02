@@ -73,4 +73,4 @@ Agent tokens only là tổng user + assistant của mọi lượt (bao gồm rec
 
 ## Bonus và tự đánh giá
 
-Không thực hiện bonus confidence threshold, memory decay hoặc live mode; B1–B3: 0/10. Dự kiến phạm vi kỹ thuật được triển khai: C1 5, C2 10, C3 15, C4 10, C5 15, C6 10, C7 10, C8 10, C9 5, C10 tối đa 10. Đây là đối chiếu phạm vi rubric (tối đa 100), không phải điểm tự chấm đã được xác nhận; C10 còn thiếu xác nhận commit bài làm và cần người học tự đánh giá/giải thích từng tiêu chí. Không khẳng định đạt 100 điểm.
+Không thực hiện bonus confidence threshold, memory decay hoặc live mode; B1–B3: 0/10. Dự kiến phạm vi kỹ thuật được triển khai: C1 5, C2 10, C3 15, C4 10, C5 15, C6 10, C7 10, C8 10, C9 5, C10 tối đa 10. Đây là đối chiếu phạm vi rubric (tối đa 100), không phải điểm tự chấm đã được xác nhận
